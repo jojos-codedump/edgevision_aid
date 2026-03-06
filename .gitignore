@@ -1,0 +1,26 @@
+# Environments
+venv/
+.env
+
+# Cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Core models & weights
+models/
+*.onnx
+*.pt
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# IDEs
+.vscode/
+.idea/

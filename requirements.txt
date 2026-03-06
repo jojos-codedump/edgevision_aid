@@ -1,0 +1,5 @@
+opencv-python==4.9.0.80
+onnxruntime==1.17.1
+pyttsx3==2.90
+psutil==5.9.8
+pyyaml==6.0.1

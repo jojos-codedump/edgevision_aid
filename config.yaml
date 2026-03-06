@@ -1,0 +1,29 @@
+# EdgeVision Aid - Configuration
+
+camera:
+  index: 0
+  use_dshow: true
+  resolution: [640, 480]
+  fps: 30
+
+detection:
+  confidence_threshold: 0.5
+  nms_threshold: 0.4
+  # Classes we care about (based on COCO or typical YOLO models)
+  # Examples: 0: person, 2: car, 9: traffic light, 11: stop sign
+  # This mapping is model-dependent and needs fine-tuning based on the ONNX model used
+  target_classes: [0, 2, 9, 11]
+
+alerts:
+  # Minimum time (in seconds) between alerts for the SAME object class
+  cooldown_seconds: 5.0
+  tts_rate: 150
+  tts_volume: 1.0
+
+power:
+  # Emits warning when battery drops below this percentage (if applicable)
+  warning_threshold_pct: 15.0
+
+logging:
+  max_bytes: 5242880  # 5 MB
+  backup_count: 3
